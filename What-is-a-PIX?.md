@@ -6,10 +6,10 @@ Everything onward is either two things:
 * A new row code: **nr**
 
 ### To define a color hex code
-* The first two numbers define the transparency of a pixel
-* The third and fourth numbers represent the red value of a pixel
-* The fifth and sixth numbers represent the green value of a pixel
-* The seventh and eighth numbers represent the blue value of a pixel
+* The first two digits define the transparency of a pixel
+* The third and fourth digits represent the red value of a pixel
+* The fifth and sixth digits represent the green value of a pixel
+* The seventh and eighth digits represent the blue value of a pixel
 * **0x** can optionally be added to the start of a color code
 
 ### Example
