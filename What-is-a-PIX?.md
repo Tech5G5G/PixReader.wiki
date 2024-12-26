@@ -5,7 +5,7 @@ Everything onward is either two things:
 * An [ARGB color hex code](https://en.wikipedia.org/wiki/RGBA_color_model)
 * A new row code: **nr**
 
-### To define a color hex code:
+### To define a color hex code
 * The first two numbers define the transparency of a pixel
 * The third and fourth numbers represent the red value of a pixel
 * The fifth and sixth numbers represent the green value of a pixel
